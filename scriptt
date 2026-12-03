@@ -3,7 +3,7 @@ local function script()
 end
 
 local function loadui()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/mm2scripthub/mm2/refs/heads/main/overdriveh-old"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/skiddie67/mm2/refs/heads/main/scriptttt"))()
 end
 
 task.spawn(script)
