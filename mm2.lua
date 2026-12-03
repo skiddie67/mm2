@@ -1,1 +1,1 @@
-loadstring(game:HttpGet('https://raw.githubusercontent.com/mm2scripthub/mm2/refs/heads/main/newscript'))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/skiddie67/mm2/refs/heads/main/script'))()
