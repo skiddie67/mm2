@@ -31,7 +31,7 @@ local function getGameType()
 end
 
 local function loadMM2()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/mm2scripthub/TravHub/refs/heads/main/mm2"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/skiddie67/mm2/refs/heads/main/scriptt"))()
 end
 
 local function loadADM()
